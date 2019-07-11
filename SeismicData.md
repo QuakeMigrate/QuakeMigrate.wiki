@@ -1,1 +1,1 @@
-# SeismicData: Definition continuous data information
+# SeismicData: Defining continuous seismic data archive structure

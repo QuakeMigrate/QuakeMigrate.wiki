@@ -1,0 +1,1 @@
+SeismicData: Definition continuous data information

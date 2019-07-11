@@ -1,0 +1,1 @@
+Detect: Decimated detection of maximum coalescence through time

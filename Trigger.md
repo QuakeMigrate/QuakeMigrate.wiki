@@ -1,0 +1,1 @@
+# Trigger: Event triggering from maximum coalescence

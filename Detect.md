@@ -1,1 +1,1 @@
-Detect: Decimated detection of maximum coalescence through time
+# Detect: Decimated detection of maximum coalescence through time
